@@ -11,7 +11,6 @@ environment.
 
 ## 1. Project home pages & code
 
-- **LVBS umbrella org (docs/discussions):** https://github.com/Linux-VBS
 - **Heki / LVBS-KVM (PoC code, history):** https://github.com/heki-linux
   - LVBS Hyper-V tree (VTL0 + VTL1 guest kernel changes): https://github.com/heki-linux/lvbs-linux
 - **Litebox (Rust secure-kernel library OS, MIT):** https://github.com/microsoft/litebox
